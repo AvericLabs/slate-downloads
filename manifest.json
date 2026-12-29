@@ -1,17 +1,17 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.99.0",
+  "version": "0.100.2",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.99.0/Slate-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.100.2/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Settings has a new Appearance page. Pick Dusk, Dawn or your own colour for light and for dark.",
-    "Choose a framed or straight window, a fade or plain sidebar, and how wide the sidebar is.",
-    "Slate Notes wears the same colours. Slate looks the same until you change something."
+    "Slate Notes has a notch: a tiny pill at the bottom of the screen, over every app. Rest on it to open your last note, start a new one or pick a recent one.",
+    "Closing Slate Notes' window keeps the notch ready. Quit Slate Notes to end both, or turn the notch off in the ... menu.",
+    "Slate Notes has its folder tabs back, and the page fills the window."
   ],
   "listed": false,
   "audience": "dev",
