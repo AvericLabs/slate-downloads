@@ -1,15 +1,17 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.98.7",
+  "version": "0.98.8",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.7/Slate-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.98.8/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "With Hide money on, renewal reminders leave out the price."
+    "Insights in Money shows the page views of any website that PostHog counts.",
+    "The rise in MRR and subscribers no longer counts all of Stripe's as new.",
+    "Insights is reworded, and says Not read where Stripe gives no figure."
   ],
   "listed": false,
   "audience": "dev",
