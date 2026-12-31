@@ -1,15 +1,18 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.101.9",
+  "version": "0.101.10",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.9/Slate-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.101.10/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "On Windows, you can resize the window from its whole top edge and both top corners again, including over the buttons."
+    "Slate Notes is flat now, with one plain colour behind its title and tabs. The open tab stands out in light and dark.",
+    "Search and New note share one row at the top of Slate Notes, so your notes start higher up.",
+    "Your folders are buttons under the search box. Click one to see only its notes, and a new note goes in that folder.",
+    "Click the folder under a note's name to move the note to another folder."
   ],
   "listed": false,
   "audience": "dev",
