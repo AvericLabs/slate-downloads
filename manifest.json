@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.107.0",
+  "version": "0.108.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.107.0/Slate-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.108.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Spend is now one monthly figure and one list: Overdue, Coming up, Later and Paid. It fits the window, and a press opens or folds each part. Mark one payment paid, or all of them, from the list. Pages fade out as they scroll up under the tabs. Slate does less work while it sits open. Refresh company logos is now in Settings, General. Income's Delete no longer prints over the amount. A long note no longer goes blank when you scroll it."
+    "Income and Insights are now one figure and one list each, so nothing runs off the page. Money you type in dollars now counts in pounds in every total."
   ],
   "listed": false,
   "audience": "dev",
