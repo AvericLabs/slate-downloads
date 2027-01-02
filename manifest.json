@@ -1,16 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.103.2",
+  "version": "0.103.3",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.103.2/Slate-Setup.exe",
+  "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.103.3/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/AvericLabs/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Slate and Slate Notes now check that every update really came from Averic before it installs.",
-    "An update that fails the check is refused and nothing is changed."
+    "Slate's Lungo button now says Lock in and End session, the same words Lungo uses."
   ],
   "listed": false,
   "audience": "dev",
