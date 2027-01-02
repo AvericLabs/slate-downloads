@@ -14,11 +14,11 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.107.0",
-    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.107.0/Slate.dmg",
+    "version": "0.108.0",
+    "download_url": "https://github.com/AvericLabs/slate-downloads/releases/download/v0.108.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
     "notes": [
-      "Spend is now one monthly figure and one list: Overdue, Coming up, Later and Paid. It fits the window, and a press opens or folds each part. Mark one payment paid, or all of them, from the list. Pages fade out as they scroll up under the tabs. Slate does less work while it sits open. Refresh company logos is now in Settings, General. Income's Delete no longer prints over the amount. A long note no longer goes blank when you scroll it."
+      "Income and Insights are now one figure and one list each, so nothing runs off the page. Money you type in dollars now counts in pounds in every total. On the Mac, opening or folding a row no longer sends a scrolled page back to the top."
     ]
   }
 }
